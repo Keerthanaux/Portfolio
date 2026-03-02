@@ -765,7 +765,10 @@ h2 {
   }
 
   .process-wrapper::before {
-    display: none; /* remove long line on tablet */
+    top: 25px;
+  left: 5%;
+  width: 90%;
+  height: 2px;
   }
 
   .cta-footer::before {
@@ -827,11 +830,13 @@ h2 {
   .about-card {
     padding: 18px;
   }
-
-
-  .skills {
+.skills {
     padding: 60px 8%;
   }
+   .process-wrapper {
+   flex-wrap: wrap;
+  justify-content: center;
+   }
 
   .projects {
     padding: 60px 8%;
@@ -846,6 +851,14 @@ h2 {
     height: 42px;
     font-size: 14px;
   }
+  .line {
+    position: absolute;
+    left: 50%;
+    height: 100%;
+    width: 2px;
+    background: #ddd;
+}
+
 
   .cta-footer {
     padding: 80px 8%;
